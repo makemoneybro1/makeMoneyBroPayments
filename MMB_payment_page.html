@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MAKE MONEY BRO — Payment Options</title>
+<style>
+:root {
+  --bg: #0a0a0a;
+  --card: #111;
+  --text: #fff;
+  --muted: #bbb;
+  --accent: #ffd400;
+  --accent-dark: #ffcc00;
+}
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: "Poppins", sans-serif;
+  margin: 0;
+  padding: 0;
+}
+.container {
+  max-width: 900px;
+  margin: auto;
+  padding: 20px;
+}
+header {
+  background: var(--card);
+  border: 1px solid rgba(255, 212, 0, 0.25);
+  border-radius: 15px;
+  padding: 20px;
+  margin-bottom: 25px;
+  text-align: center;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.4);
+}
+header h1 {
+  color: var(--accent);
+  margin-bottom: 5px;
+}
+header p {
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+.upi-id {
+  background: #1a1a1a;
+  border: 1px solid var(--accent);
+  padding: 10px;
+  border-radius: 10px;
+  margin: 10px auto;
+  display: inline-block;
+}
+.copy-btn {
+  background: var(--accent);
+  color: #000;
+  font-weight: bold;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 8px;
+  cursor: pointer;
+  margin-left: 6px;
+}
+section {
+  background: var(--card);
+  border: 1px solid rgba(255,212,0,0.25);
+  border-radius: 15px;
+  padding: 15px 20px;
+  margin-bottom: 18px;
+}
+section h2 {
+  color: var(--accent);
+  margin-bottom: 6px;
+}
+section p {
+  color: var(--muted);
+  margin-top: 0;
+}
+.options {
+  display: grid;
+  gap: 10px;
+  margin-top: 12px;
+}
+.pay-btn {
+  display: block;
+  text-align: center;
+  background: var(--accent);
+  color: #111;
+  font-weight: 700;
+  padding: 12px 14px;
+  border-radius: 10px;
+  text-decoration: none;
+}
+.qr {
+  display: flex;
+  justify-content: center;
+  margin-top: 10px;
+}
+footer {
+  text-align: center;
+  color: var(--muted);
+  margin-top: 25px;
+  font-size: 0.9rem;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+  <header>
+    <h1>MAKE MONEY BRO</h1>
+    <p>Welcome to MAKE MONEY BRO — Payment Options</p>
+    <div class="upi-id">
+      <strong>UPI ID:</strong> KANDUKURI.RAHUL88@YBL
+      <button class="copy-btn" onclick="copyUPI()">Copy</button>
+    </div>
+    <p>Tap below to pay securely via UPI (GPay / PhonePe / Paytm / BHIM).</p>
+  </header>
+
+  <!-- Stock Market Class -->
+  <section>
+    <h2>Stock Market Class</h2>
+    <p>Training by MAKE MONEY BRO</p>
+    <div class="options">
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=6000&cu=INR&tn=StockMarketClassFullFee">Full Fee (₹6000)</a>
+      <div class="qr"><canvas id="qr1"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=3000&cu=INR&tn=StockMarketClassPreBooking">Pre-Booking (₹3000)</a>
+      <div class="qr"><canvas id="qr2"></canvas></div>
+    </div>
+  </section>
+
+  <!-- Group 1 -->
+  <section>
+    <h2>Group 1 — 2K/3K Profits</h2>
+    <p>Daily Profits Group</p>
+    <div class="options">
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=6000&cu=INR&tn=Group1_1Month">1 Month (₹6000)</a>
+      <div class="qr"><canvas id="qr3"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=12000&cu=INR&tn=Group1_2Months">2 Months (₹12000)</a>
+      <div class="qr"><canvas id="qr4"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=13000&cu=INR&tn=Group1_3Months">3 Months (₹13000)</a>
+      <div class="qr"><canvas id="qr5"></canvas></div>
+    </div>
+  </section>
+
+  <!-- Group 2 -->
+  <section>
+    <h2>Group 2 — 7K Daily Profits</h2>
+    <p>Premium Profits Group</p>
+    <div class="options">
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=14000&cu=INR&tn=Group2_1Month">1 Month (₹14000)</a>
+      <div class="qr"><canvas id="qr6"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=28000&cu=INR&tn=Group2_2Months">2 Months (₹28000)</a>
+      <div class="qr"><canvas id="qr7"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=23000&cu=INR&tn=Group2_3MonthsOffer">3 Months Offer (₹23000)</a>
+      <div class="qr"><canvas id="qr8"></canvas></div>
+    </div>
+  </section>
+
+  <!-- Group 3 -->
+  <section>
+    <h2>Group 3 — 17K Call Group</h2>
+    <p>High Momentum Calls</p>
+    <div class="options">
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=24000&cu=INR&tn=Group3_1Month">1 Month (₹24000)</a>
+      <div class="qr"><canvas id="qr9"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=48000&cu=INR&tn=Group3_2Months">2 Months (₹48000)</a>
+      <div class="qr"><canvas id="qr10"></canvas></div>
+
+      <a class="pay-btn" href="upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=33000&cu=INR&tn=Group3_3MonthsOffer">3 Months Offer (₹33000)</a>
+      <div class="qr"><canvas id="qr11"></canvas></div>
+    </div>
+  </section>
+
+  <footer>
+    <p>Payments go directly to <strong>MAKE MONEY BRO</strong> via UPI.<br>
+    You can click the button on mobile or scan the QR code on desktop to complete your payment.</p>
+  </footer>
+</div>
+
+<!-- QR Generator Script -->
+<script src="https://cdn.jsdelivr.net/npm/qrious/dist/qrious.min.js"></script>
+<script>
+function copyUPI() {
+  const upi = "KANDUKURI.RAHUL88@YBL";
+  navigator.clipboard.writeText(upi).then(() => alert("UPI ID copied: " + upi));
+}
+const qrData = [
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=6000&cu=INR&tn=StockMarketClassFullFee",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=3000&cu=INR&tn=StockMarketClassPreBooking",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=6000&cu=INR&tn=Group1_1Month",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=12000&cu=INR&tn=Group1_2Months",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=13000&cu=INR&tn=Group1_3Months",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=14000&cu=INR&tn=Group2_1Month",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=28000&cu=INR&tn=Group2_2Months",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=23000&cu=INR&tn=Group2_3MonthsOffer",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=24000&cu=INR&tn=Group3_1Month",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=48000&cu=INR&tn=Group3_2Months",
+  "upi://pay?pa=KANDUKURI.RAHUL88@YBL&pn=MakeMoneyBro&am=33000&cu=INR&tn=Group3_3MonthsOffer"
+];
+qrData.forEach((data, i) => {
+  new QRious({
+    element: document.getElementById("qr" + (i+1)),
+    value: data,
+    size: 120,
+    background: "#111",
+    foreground: "#ffd400"
+  });
+});
+</script>
+
+</body>
+</html>
